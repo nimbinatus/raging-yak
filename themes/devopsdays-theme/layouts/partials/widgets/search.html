@@ -1,0 +1,19 @@
+{{ if isset .Site.Params.widgets "search" }}
+{{ if .Site.Params.widgets.search }}
+<div class="panel panel-default sidebar-menu">
+
+    <div class="panel-heading">
+      <h3 class="panel-title">{{ i18n "searchTitle" }}</h3>
+    </div>
+
+    <div class="panel-body">
+        <link href="/pagefind/pagefind-component-ui.css" rel="stylesheet">
+        <script src="/pagefind/pagefind-component-ui.js" type="module"></script>
+        <pagefind-searchbox></pagefind-searchbox>
+    </div>
+</div>
+{{ end }}
+{{ end }}
+<link href="/pagefind/pagefind-component-ui.css" rel="stylesheet">
+<script src="/pagefind/pagefind-component-ui.js" type="module"></script>
+<pagefind-searchbox></pagefind-searchbox>

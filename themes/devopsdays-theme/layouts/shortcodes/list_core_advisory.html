@@ -1,0 +1,20 @@
+<em>Advisory</em><br>
+{{ $data := dict }}
+{{ $path := "core.json" }}
+{{ with .Page.Resources.Get $path }}
+  {{ with . | transform.Unmarshal }}
+    {{ $data = . }}
+  {{ end }}
+{{ else }}
+  {{ errorf "Unable to get page resource %q" $path }}
+{{ end }}
+{{- $len := (len $data.advisory) -}}
+{{- range $index, $organizer := $data.advisory -}}
+  {{- if ne (add $index 1) $len -}}
+    {{ $organizer }},&nbsp;
+  {{- else -}}
+    {{ $organizer }}
+  {{- end -}}
+{{- end -}}
+<br>
+<br>

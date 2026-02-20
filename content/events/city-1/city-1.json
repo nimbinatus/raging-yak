@@ -1,0 +1,16 @@
+{
+  "city-1": {
+    "alias": "city-1@devopsdays.org",
+    "current": "2024",
+    "organizers": [
+      {
+        "name": "Person Person",
+        "bio": "skhjefh shdkfhkhk"
+      },
+      {
+        "name": "Person2 Person2",
+        "bio": "di fkhdljhjghjf"
+      }
+    ]
+  }
+}
